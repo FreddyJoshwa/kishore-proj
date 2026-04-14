@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0a0f1c;
+  color: #e5e7eb;
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+}
+
+.navbar h2 {
+  color: #22c55e;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #94a3b8;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: #22c55e;
+  color: black;
+}
+
+/* PAGE */
+.assignments-page,
+.dashboard-page {
+  padding: 40px;
+}
+
+/* HEADER */
+.page-header h1 {
+  font-size: 32px;
+  color: #22c55e;
+}
+
+.page-header p {
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+/* GRID */
+.assignment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* CARD */
+.assignment-card {
+  background: #111827;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #1f2937;
+  transition: 0.3s;
+}
+
+.assignment-card:hover {
+  transform: translateY(-5px);
+  border-color: #22c55e;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
+}
+
+.assignment-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.assignment-top h3 {
+  font-size: 18px;
+}
+
+/* STATUS */
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.pending {
+  background: #facc15;
+  color: black;
+}
+
+.submitted {
+  background: #22c55e;
+  color: black;
+}
+
+/* INFO */
+.assignment-info p {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+/* BUTTONS */
+.assignment-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.file-input {
+  display: none;
+}
+
+.choose-btn {
+  background: #6366f1;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.submit-btn {
+  background: #22c55e;
+  color: black;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.submit-btn:hover,
+.choose-btn:hover {
+  opacity: 0.8;
+}
+
+/* DASHBOARD */
+.stats-grid {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-box {
+  flex: 1;
+  background: #111827;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid #1f2937;
+}
+
+.stat-box h2 {
+  font-size: 36px;
+  color: #22c55e;
+}
+
+.stat-box p {
+  color: #94a3b8;
+}
